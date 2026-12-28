@@ -1,0 +1,4 @@
+# Runtime dependencies for the Docker image (tested by Stephen: Python 3.12, TF 2.22, Streamlit 1.68)
+tensorflow==2.22.0
+pillow>=10.0
+streamlit==1.68.0

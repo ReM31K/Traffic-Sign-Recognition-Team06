@@ -1,0 +1,21 @@
+{
+    "test_images": 12630,
+    "num_classes": 43,
+    "batch_size": 64,
+    "top1_correct": 11664,
+    "top1_accuracy_percent": 92.35154394299288,
+    "top3_correct": 12299,
+    "top3_accuracy_percent": 97.37925574030088,
+    "macro_precision": 0.8977525613309728,
+    "macro_recall": 0.8789542482757852,
+    "macro_f1": 0.8804869979057361,
+    "weighted_precision": 0.9259513261547213,
+    "weighted_recall": 0.9235154394299288,
+    "weighted_f1": 0.9220664908237044,
+    "preprocessing_seconds": 14.179090500000013,
+    "model_prediction_seconds": 7.418831600000005,
+    "evaluation_loop_seconds": 21.6363743,
+    "batched_model_ms_per_image": 0.5873975930324628,
+    "evaluation_loop_images_per_second": 583.7392080982811,
+    "timing_note": "CPU model.predict calls on batches, including first-batch warm-up. Batched time per image is not single-request latency. Model loading and report generation are excluded."
+}
